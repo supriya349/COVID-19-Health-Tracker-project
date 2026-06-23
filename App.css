@@ -1,0 +1,31 @@
+.card {
+  width: 420px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.country-name {
+  color: black;
+  margin-bottom: 15px;
+}
+
+.alert {
+  background: #ffdddd;
+  color: red;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.safe-alert {
+  background: #ddffdd;
+  color: green;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-weight: bold;
+}
